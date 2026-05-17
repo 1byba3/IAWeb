@@ -1,0 +1,142 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b0f19;
+    color: #e2e8f0;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-image: linear-gradient(rgba(17, 24, 39, 0.75), rgba(17, 24, 39, 0.75)), url('https://res.cloudinary.com/dfu59znpu/image/upload/q_auto/f_auto/v1779033127/artificial-intelligence-technology-psd-layered-banner_1892549_ja5ouq.webp');
+    background-size: cover;
+    background-position: center;
+    color: #00d2ff;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 2px solid #00d2ff;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+header p {
+    margin-top: 10px;
+    color: #e2e8f0;
+    font-size: 18px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+nav {
+    background-color: #111827;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    display: inline-block;
+    color: #e5e7eb;
+    text-decoration: none;
+    padding: 15px 25px;
+}
+
+nav ul li a:hover {
+    background-color: #1f2937;
+    color: #00d2ff;
+}
+
+main {
+    width: 80%;
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #111827;
+    padding: 20px;
+    border: 1px solid #1f2937;
+    border-radius: 8px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #00d2ff;
+    border-bottom: 2px solid #00d2ff;
+    padding-bottom: 5px;
+}
+
+blockquote {
+    font-style: italic;
+    background-color: #1f2937;
+    padding: 15px;
+    margin: 20px 0;
+    border-left: 5px solid #00d2ff;
+    color: #9ca3af;
+}
+
+.tarjeta {
+    background-color: #1f2937;
+    padding: 15px;
+    margin-top: 15px;
+    border: 1px dashed #4b5563;
+}
+
+.tarjeta h3 {
+    color: #00d2ff;
+    margin-top: 0;
+}
+
+.grupo-control {
+    margin-bottom: 15px;
+}
+
+.grupo-control label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #9ca3af;
+}
+
+.grupo-control input, 
+.grupo-control select, 
+.grupo-control textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #4b5563;
+    background-color: #1f2937;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.boton-enviar {
+    background-color: #00d2ff;
+    color: #111827;
+    padding: 12px 20px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-enviar:hover {
+    background-color: #00a2cc;
+}
+
+footer {
+    background-color: #111827;
+    color: #9ca3af;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
